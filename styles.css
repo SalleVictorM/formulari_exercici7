@@ -32,8 +32,9 @@ h1 {
     border: 2px solid #162447;
     border-radius: 8px;
     padding: 20px;
-    margin-bottom: 20px;
+    margin: 0 0 20px 0;
     background: #1f2833;
+    min-width: 0;
 }
 
 .section-title {
@@ -69,8 +70,6 @@ textarea {
     background-color: #0b0c10;
     color: #fff;
     font-size: 1rem;
-    outline: none;
-    transition: all 0.3s ease;
 }
 
 input:focus, select:focus, textarea:focus {
@@ -105,11 +104,6 @@ input:focus, select:focus, textarea:focus {
 
 a {
     color: #66fcf1;
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: underline;
 }
 
 .button-group {
@@ -126,7 +120,6 @@ button {
     font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
-    transition: background 0.3s ease, transform 0.2s ease;
 }
 
 button[type="submit"] {
@@ -136,7 +129,6 @@ button[type="submit"] {
 
 button[type="submit"]:hover {
     background-color: #6f73d2;
-    transform: translateY(-2px);
 }
 
 button[type="reset"] {
@@ -147,15 +139,4 @@ button[type="reset"] {
 button[type="reset"]:hover {
     background-color: #424b64;
     color: white;
-    transform: translateY(-2px);
-}
-
-@media (max-width: 480px) {
-    .form-container {
-        padding: 20px;
-    }
-    .radio-group, .checkbox-group {
-        flex-direction: column;
-        gap: 10px;
-    }
 }
