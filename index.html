@@ -4,17 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inscripción a Torneo de Videojuegos</title>
-    <link rel="stylesheet" href="layout.css">
-    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <div class="form-container">
         <h1>Inscripción al Torneo de Videojuegos</h1>
-        
+
         <form>
-            <div class="section-group">
-                <div class="section-title">Información Personal</div>
+            <fieldset class="section-group">
+                <legend class="section-title">Información Personal</legend>
 
                 <div class="form-group">
                     <label for="nombre">Nombre completo:</label>
@@ -28,17 +27,17 @@
 
                 <div class="form-group">
                     <label for="edad">Edad:</label>
-                    <input type="number" id="edad" name="edad" min="16" required placeholder="Mínimo 16 años">
+                    <input type="number" id="edad" name="edad" min="16" placeholder="Mínimo 16 años">
                 </div>
 
                 <div class="form-group">
                     <label for="fecha_nacimiento">Fecha de nacimiento:</label>
-                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
                 </div>
-            </div>
+            </fieldset>
 
-            <div class="section-group">
-                <div class="section-title">Perfil de Jugador</div>
+            <fieldset class="section-group">
+                <legend class="section-title">Perfil de Jugador</legend>
 
                 <div class="form-group">
                     <label for="nickname">Nombre del jugador (nickname):</label>
@@ -52,11 +51,11 @@
 
                 <div class="form-group">
                     <label for="videojuego">Videojuego del torneo:</label>
-                    <select id="videojuego" name="videojuego" required>
+                    <select id="videojuego" name="videojuego">
                         <option value="" disabled selected>-- Selecciona un videojuego --</option>
                         <option value="valorant">Valorant</option>
                         <option value="fc26">EA Sports FC 26</option>
-                        <option value="league_of_legends">League of Legends</option>
+                        <option value="lol">League of Legends</option>
                         <option value="tekken8">Tekken 8</option>
                     </select>
                 </div>
@@ -64,7 +63,7 @@
                 <div class="form-group">
                     <label>Plataforma (Selección única):</label>
                     <div class="radio-group">
-                        <label class="radio-label"><input type="radio" name="plataforma" value="PC" required> PC</label>
+                        <label class="radio-label"><input type="radio" name="plataforma" value="PC"> PC</label>
                         <label class="radio-label"><input type="radio" name="plataforma" value="PlayStation"> PlayStation</label>
                         <label class="radio-label"><input type="radio" name="plataforma" value="Xbox"> Xbox</label>
                     </div>
@@ -78,10 +77,10 @@
                         <label class="checkbox-label"><input type="checkbox" name="disponibilidad" value="Noche"> Noche</label>
                     </div>
                 </div>
-            </div>
+            </fieldset>
 
-            <div class="section-group">
-                <div class="section-title">Detalles y Aceptación</div>
+            <fieldset class="section-group">
+                <legend class="section-title">Detalles y Aceptación</legend>
 
                 <div class="form-group">
                     <label for="comentarios">Comentarios adicionales:</label>
@@ -90,9 +89,9 @@
 
                 <div class="form-group terms-group">
                     <input type="checkbox" id="normas" name="normas" required>
-                    <label for="normas">Acepto las <a href="#normas-torneo" target="_blank">normas del torneo [ToS]</a></label>
+                    <label for="normas">Acepto las <a href="normas.html">normas del torneo [ToS]</a></label>
                 </div>
-            </div>
+            </fieldset>
 
             <div class="button-group">
                 <button type="submit">Inscribirse</button>
